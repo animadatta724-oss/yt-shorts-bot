@@ -257,7 +257,8 @@
   "commented": false,
   "views": 1,
   "likes": 0,
-  "c_try": 2
+  "c_try": 3,
+  "avg_view_pct": 0.0
  },
  {
   "id": "a95DgImr25k",
@@ -279,6 +280,9 @@
   "ts": 1796646600.0,
   "created": 1796560456.5612829,
   "comment": "अगर इस छोटे से जीव का मुक्का इंसान को लगे तो क्या होगा? अपनी राय बताएं!",
-  "commented": false
+  "commented": false,
+  "views": 0,
+  "likes": 0,
+  "c_try": 1
  }
 ]
