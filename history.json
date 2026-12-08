@@ -204,9 +204,10 @@
   "created": 1795867837.4830158,
   "comment": "क्या आप जानते थे कि पेट का तेजाब लोहे को भी पिघला सकता है? कमेंट में बताएं!",
   "commented": false,
-  "views": 0,
+  "views": 1,
   "likes": 0,
-  "c_try": 3
+  "c_try": 3,
+  "avg_view_pct": 0.0
  },
  {
   "id": "4PYu-KzUBHo",
@@ -283,6 +284,6 @@
   "commented": false,
   "views": 0,
   "likes": 0,
-  "c_try": 1
+  "c_try": 2
  }
 ]
