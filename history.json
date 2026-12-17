@@ -309,7 +309,8 @@
   "commented": false,
   "views": 1,
   "likes": 0,
-  "c_try": 3
+  "c_try": 3,
+  "avg_view_pct": 0.0
  },
  {
   "id": "udOe8zD1Twc",
@@ -334,7 +335,7 @@
   "commented": false,
   "views": 0,
   "likes": 0,
-  "c_try": 2
+  "c_try": 3
  },
  {
   "id": "BtAacZ76tug",
@@ -359,6 +360,28 @@
   "commented": false,
   "views": 0,
   "likes": 0,
-  "c_try": 1
+  "c_try": 2
+ },
+ {
+  "id": "RkULSXGmQi8",
+  "title": "क्या T-Rex इंसानों के ज्यादा करीब था? Dinosaur Facts",
+  "topic": "T-Rex Closer to Humans Than Stegosaurus",
+  "category": "science",
+  "style": "question",
+  "hook_style": "number",
+  "slot": "20",
+  "voice": "hi-IN-MadhurNeural",
+  "script": [
+   "क्या T-Rex स्टेगोसॉरस से ज्यादा इंसानों के करीब था?",
+   "फिल्मों में इन्हें अक्सर साथ लड़ते हुए दिखाया जाता है।",
+   "लेकिन हकीकत में ये दोनों कभी एक साथ नहीं रहे।",
+   "स्टेगोसॉरस करीब 15 करोड़ साल पहले विलुप्त हो चुका था।",
+   "जबकि T-Rex आज से केवल 6.6 करोड़ साल पहले था।",
+   "यानी T-Rex का वक्त हमारे ज्यादा करीब था, इसीलिए सोचिए..."
+  ],
+  "ts": 1797517800.0,
+  "created": 1797502794.9925451,
+  "comment": "क्या आपको भी लगता था कि सारे डायनासोर एक ही समय पर जिंदा थे? कमेंट में बताएं!",
+  "commented": false
  }
 ]
