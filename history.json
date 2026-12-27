@@ -333,7 +333,7 @@
   "created": 1797278171.113681,
   "comment": "क्या आपने कभी कई साल पुराना शहद चखा है? कमेंट में बताएं!",
   "commented": false,
-  "views": 0,
+  "views": 1,
   "likes": 0,
   "c_try": 3
  },
@@ -496,7 +496,8 @@
   "commented": false,
   "views": 1,
   "likes": 0,
-  "c_try": 2
+  "c_try": 3,
+  "avg_view_pct": 0.0
  },
  {
   "id": "yrFBF2P1pa4",
@@ -521,6 +522,6 @@
   "commented": false,
   "views": 0,
   "likes": 0,
-  "c_try": 1
+  "c_try": 2
  }
 ]
